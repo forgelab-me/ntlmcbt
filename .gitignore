@@ -1,0 +1,9 @@
+# Local configuration and secrets: never commit these.
+.env
+*.pem
+*.crt
+*.key
+
+# Build and fuzzing output
+/dist/
+coverage.out

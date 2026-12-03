@@ -1,0 +1,2 @@
+# Normalise line endings so gofmt and the CI agree whatever the checkout platform.
+* text=auto eol=lf
