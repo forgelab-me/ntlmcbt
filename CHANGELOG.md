@@ -7,6 +7,8 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-03
+
 ### Added
 
 - First release: `Transport`, an `http.RoundTripper` that authenticates with NTLMv2 (MIC, or LMv2 when the
